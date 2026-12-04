@@ -6,6 +6,8 @@ Press **Print Screen** or choose **New Screenshot** in the gallery. The overlay 
 2. Hold the left mouse button and drag diagonally to the other corner.
 3. Release to capture the region. You can drag across monitors if the area spans them.
 
+![Active region capture showing a green rectangle and full monitor guides](https://raw.githubusercontent.com/wiki/philipthamm/SnipNation/images/capture-region.png)
+
 ## Capture a window or an individual control
 
 1. Hover over the application window. Pause briefly over a specific pane, button, or control for a smaller outline where the application exposes one.

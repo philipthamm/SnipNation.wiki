@@ -33,6 +33,6 @@ Use the **create_guide** prompt if your client exposes MCP prompts. For example,
 3. Review the screenshot before the client calls `edit_screenshot`. Ask it to add numbered callouts and, where useful, a crop or an arrow. If needed, use `open_editor` to make manual adjustments.
 4. Use `export_screenshot` to write the PNG to a full Windows path. Review the exported file and check that each instruction points to the right part of the image.
 
-![Editor showing the heading and numbered callouts for a guide](https://raw.githubusercontent.com/philipthamm/SnipNation/readme-screenshots/editor-light.png)
+![Exported example with a highlighted heading and numbered callouts](https://raw.githubusercontent.com/wiki/philipthamm/SnipNation/images/guide-result.png)
 
 For accepted coordinates, revision handling, and the full tool reference, see the [MCP configuration and tool reference](https://github.com/philipthamm/SnipNation/blob/main/MCP.md).

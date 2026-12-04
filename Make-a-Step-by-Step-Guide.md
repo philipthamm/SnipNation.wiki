@@ -23,6 +23,8 @@ In this example, a teammate needs to locate the heading and review two paragraph
 2. Open the exported PNG to check that the heading and number badges can be read and that the image contains only the intended sample content.
 3. Insert the PNG into your document or knowledge base. Put short instructions directly below it.
 
+![Exported example PNG with the annotated heading and two numbered callouts](https://raw.githubusercontent.com/wiki/philipthamm/SnipNation/images/guide-result.png)
+
 1. Read the first paragraph under the framed heading. Summarize it in one sentence.
 2. Review the second paragraph and add one question for the author.
 

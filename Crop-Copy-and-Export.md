@@ -26,3 +26,5 @@ Gallery items keep the original capture alongside the editable crop and annotati
 2. Choose a folder and a new filename. Choose **PNG** for interface screenshots, diagrams, and text to preserve crisp edges. Choose **JPEG** when you need that format.
 3. Save, then open the exported file in an image viewer. Check that the crop, labels, and any obscured areas look as intended.
 4. Insert or attach that PNG or JPEG in your guide. For a quick copy as a file, drag a gallery thumbnail into File Explorer to create a PNG.
+
+![A finished PNG containing a frame and numbered callouts, with no editor or capture chrome](https://raw.githubusercontent.com/wiki/philipthamm/SnipNation/images/guide-result.png)
